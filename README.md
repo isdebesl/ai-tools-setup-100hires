@@ -22,6 +22,8 @@
   - Resolved by using the extension interface directly inside Cursor instead of the terminal command
 - Initially tried using the conventional Git commit and push workflow within Cursor's environment
     - Later explored Cursor Agents to better understand how Cursor AI features and automation work
-
+- Encountered a minor issue because GitHub was not initially authorized and connected to Cursor
+    -  Cursor Agents were used first to explore Cursor AI features and assist with the workflow; after completing GitHub authorization, committing and pushing through Cursor's interface became much simpler
+    
 ## Result
 The repository was successfully created and uploaded to GitHub.
