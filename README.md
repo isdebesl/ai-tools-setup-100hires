@@ -20,6 +20,8 @@
   - Resolved by verifying that the extension installation was successful and documenting the authentication limitation
 - The `claude` terminal command was not recognized in PowerShell
   - Resolved by using the extension interface directly inside Cursor instead of the terminal command
+- Initially tried using the conventional Git commit and push workflow within Cursor's environment
+    - Later explored Cursor Agents to better understand how Cursor AI features and automation work
 
 ## Result
 The repository was successfully created and uploaded to GitHub.
