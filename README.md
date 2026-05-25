@@ -1,0 +1,25 @@
+# AI Tools Setup
+
+## Installed Tools
+- Cursor IDE
+- Claude Code Extension
+- Codex Extension
+
+## Steps Completed
+1. Installed Cursor IDE
+2. Installed Claude Code extension
+3. Installed Codex extension
+4. Logged into both extensions
+5. Created a public GitHub repository
+6. Opened the repository in Cursor
+7. Created this README.md file
+8. Committed and pushed the repository to GitHub
+
+## Issues Encountered
+- Claude Code required a subscription or API access for full authentication
+  - Resolved by verifying that the extension installation was successful and documenting the authentication limitation
+- The `claude` terminal command was not recognized in PowerShell
+  - Resolved by using the extension interface directly inside Cursor instead of the terminal command
+
+## Result
+The repository was successfully created and uploaded to GitHub.
